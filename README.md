@@ -74,3 +74,4 @@ npm run build
 - ESLint
 - GitHub Actions
 - Docker
+Проверка автоматических тестов и ESLint через GitHub Actions.
