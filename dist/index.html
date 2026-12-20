@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlashCards — карточки для обучения</title>
+  <script type="module" crossorigin src="/flashcards-frontend/assets/index-69MNndE_.js"></script>
+  <link rel="stylesheet" crossorigin href="/flashcards-frontend/assets/index-5QcHrJuj.css">
+</head>
+<body>
+    <header>
+        <h1>FlashCards</h1>
+        <p>Создавай карточки и проверяй свои знания!</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Настройки API</h2>
+            <input id="api-url" type="url" placeholder="Адрес API">
+            <button id="save-api">Сохранить адрес</button>
+        </section>
+
+        <section>
+            <h2>Создать карточку</h2>
+            <input id="question" type="text" placeholder="Вопрос">
+            <input id="answer" type="text" placeholder="Ответ">
+            <button id="create-card">Создать</button>
+        </section>
+
+        <section>
+            <h2>Мои карточки</h2>
+            <button id="load-cards">Загрузить карточки</button>
+            <div id="cards"></div>
+        </section>
+
+        <p id="message"></p>
+    </main>
+
+</body>
+</html>
